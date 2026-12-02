@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodedOk × McCollam Marine — prototype</title>
+<meta name="description" content="Prototype only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/modern.css?v=1796250921">
+<style>
+.ck{background:radial-gradient(1200px 600px at 78% 30%,rgba(39,211,230,.16),transparent 60%),var(--char);color:var(--paper);padding:calc(var(--hh) + clamp(3rem,7vw,6rem)) 0 clamp(3.5rem,8vw,7rem);overflow:hidden;position:relative}
+.ck::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.ck .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.ck-x{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-br);border:1px solid rgba(39,211,230,.35);border-radius:100px;padding:.5rem .9rem;margin-bottom:1.6rem}
+.ck-x i{width:7px;height:7px;border-radius:50%;background:var(--accent-br);box-shadow:0 0 0 0 rgba(39,211,230,.6);animation:pulse 2s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 12px rgba(39,211,230,0)}}
+.ck h1{font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.02;letter-spacing:-.04em;color:#fff;margin-bottom:1.3rem}
+.ck h1 em{font-style:normal;color:var(--accent-br)}
+.ck .lead{color:rgba(246,246,243,.78);max-width:48ch}
+.ck-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:2rem 0}
+.ck-feats div{border:1px solid var(--line-dk);border-radius:14px;padding:1rem;background:rgba(255,255,255,.03)}
+.ck-feats b{display:block;font-family:var(--disp);font-size:.98rem;color:#fff;margin-bottom:.25rem}
+.ck-feats span{font-size:.82rem;color:rgba(246,246,243,.62);line-height:1.45;display:block}
+.ck-by{display:flex;align-items:center;gap:1rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line-dk2);font-size:.86rem;color:rgba(246,246,243,.65)}
+.ck-by img{height:34px;width:auto;background:#fff;padding:.3rem .5rem;border-radius:6px}
+/* phone */
+.stage{perspective:1400px;display:grid;place-items:center}
+.phone{width:min(300px,74vw);aspect-ratio:9/18.6;border-radius:42px;background:#0a0f12;border:1px solid rgba(255,255,255,.18);padding:11px;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.04);transform:rotateY(-14deg) rotateX(6deg);transition:transform .25s ease-out;position:relative}
+.phone::before{content:"";position:absolute;top:18px;left:50%;width:84px;height:22px;border-radius:20px;background:#000;transform:translateX(-50%);z-index:3}
+.scr{height:100%;border-radius:32px;background:linear-gradient(180deg,#f6f6f3,#e9eef0);color:var(--ink);padding:3.2rem 1.05rem 1.1rem;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.scr small{font-family:var(--mono);font-size:.5rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.scr h4{font-family:var(--disp);font-weight:800;font-size:1.15rem;letter-spacing:-.03em;margin:.2rem 0 .9rem}
+.ring{width:92px;height:92px;margin:0 auto 1rem;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .t{stroke:rgba(14,17,19,.08)}
+.ring .p{stroke:var(--accent);stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:264;animation:fill 8s var(--ease) infinite}
+@keyframes fill{0%,6%{stroke-dashoffset:264}22%{stroke-dashoffset:198}38%{stroke-dashoffset:132}54%{stroke-dashoffset:66}66%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:264}}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:1.15rem}
+.row{display:flex;align-items:center;gap:.6rem;background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:.6rem .7rem;margin-bottom:.45rem;font-family:var(--disp);font-weight:600;font-size:.76rem}
+.row i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--line);position:relative;animation:tick 8s infinite}
+.row i::after{content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:0;animation:tk 8s infinite}
+.row:nth-child(4) i,.row:nth-child(4) i::after{animation-delay:1.3s}
+.row:nth-child(5) i,.row:nth-child(5) i::after{animation-delay:2.6s}
+.row:nth-child(6) i,.row:nth-child(6) i::after{animation-delay:3.9s}
+@keyframes tick{0%,12%{background:transparent;border-color:var(--line)}16%,82%{background:var(--accent);border-color:var(--accent)}94%,100%{background:transparent;border-color:var(--line)}}
+@keyframes tk{0%,12%{opacity:0}16%,82%{opacity:1}94%,100%{opacity:0}}
+.stamp{position:absolute;left:50%;bottom:1.3rem;transform:translateX(-50%) rotate(-6deg) scale(.4);opacity:0;white-space:nowrap;font-family:var(--disp);font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:#0b8d9b;border:3px solid #0b8d9b;border-radius:12px;padding:.35rem .8rem;background:rgba(246,246,243,.92);animation:stamp 8s infinite}
+@keyframes stamp{0%,66%{opacity:0;transform:translateX(-50%) rotate(-6deg) scale(1.8)}70%,92%{opacity:1;transform:translateX(-50%) rotate(-6deg) scale(1)}98%,100%{opacity:0;transform:translateX(-50%) rotate(-6deg) scale(1)}}
+.glow{position:absolute;inset:auto 10% -8% 10%;height:60px;background:radial-gradient(closest-side,rgba(39,211,230,.45),transparent);filter:blur(18px)}
+/* how it came together */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:s}
+.steps div{background:var(--white);border:1px solid var(--line-2);border-radius:16px;padding:1.6rem;counter-increment:s}
+.steps div::before{content:"0" counter(s);font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--accent)}
+.steps h3{font-family:var(--disp);font-size:1.15rem;margin:.8rem 0 .4rem}
+.steps p{font-size:.9rem;color:var(--ink-2);line-height:1.55;margin:0}
+.note{background:#fff7e0;border:1px solid #f0d98a;border-radius:12px;padding:1rem 1.2rem;font-size:.86rem;color:#5c4a00;margin-bottom:2rem}
+mark{background:#fff0b3;color:inherit;padding:0 .2em;border-radius:3px}
+.ck mark{background:rgba(255,214,90,.22);color:#ffe08a}
+@media(max-width:900px){.ck .wrap{grid-template-columns:1fr}.ck-feats{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.phone{transform:rotateY(-8deg) rotateX(4deg)}}
+@media(prefers-reduced-motion:reduce){.ring .p{animation:none;stroke-dashoffset:0}.row i{animation:none;background:var(--accent);border-color:var(--accent)}.row i::after{animation:none;opacity:1}.stamp{animation:none;opacity:1;transform:translateX(-50%) rotate(-6deg)}}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async"></a>
+      <nav class="nav">
+        <a href="../pages/about.html">About</a>
+        <div class="has-drop"><a href="../pages/services.html">Services</a>
+          <div class="drop">
+            <a href="../pages/passenger-boat-coding.html">Passenger Boat Coding</a>
+            <a href="../pages/boat-surveys.html">Boat Surveys</a>
+            <a href="../pages/boat-design.html">Naval Architecture &amp; Design</a>
+            <a href="../pages/stability.html">Stability Documentation</a>
+            <a href="../pages/fishing-vessels.html">Fishing Vessels</a>
+          </div>
+        </div>
+        <a href="../pages/gallery.html">Work</a>
+        <a href="../pages/terms.html">Terms</a>
+        <a class="enq" href="../pages/contact.html">Enquire</a>
+      </nav>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="scrim"></div>
+  <nav class="mobile-nav" aria-label="Mobile">
+  <img class="mnav-logo" src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async">
+    <a href="../pages/about.html">About</a>
+    <a href="../pages/passenger-boat-coding.html" class="sub">Passenger Boat Coding</a>
+    <a href="../pages/boat-surveys.html" class="sub">Boat Surveys</a>
+    <a href="../pages/boat-design.html" class="sub">Naval Architecture &amp; Design</a>
+    <a href="../pages/stability.html" class="sub">Stability</a>
+    <a href="../pages/fishing-vessels.html" class="sub">Fishing Vessels</a>
+    <a href="../pages/gallery.html">Work</a>
+    <a href="../pages/terms.html">Terms of Business</a>
+    <a href="../pages/contact.html">Enquire</a>
+  </nav>
+<section class="ck">
+  <div class="wrap">
+    <div>
+      <span class="ck-x"><i></i>CodedOk × McCollam Marine</span>
+      <h1>Is your vessel <em>coded&nbsp;OK?</em></h1>
+      <p class="lead">CodedOk is an app built by <mark>Joseph [surname]</mark>, with the marine know-how behind it supplied by McCollam Marine. <mark>[One sentence on what the app does for a boat owner or operator.]</mark></p>
+      <div class="ck-feats">
+        <div><b><mark>[Feature one]</mark></b><span><mark>[What it does, in a line.]</mark></span></div>
+        <div><b><mark>[Feature two]</mark></b><span><mark>[What it does, in a line.]</mark></span></div>
+        <div><b><mark>[Feature three]</mark></b><span><mark>[What it does, in a line.]</mark></span></div>
+      </div>
+      <div class="cta-row"><a class="btn btn-primary" href="#"><mark style="background:none;color:inherit">Get CodedOk [link]</mark> <span class="ar">→</span></a><a class="btn btn-ghost" href="../pages/passenger-boat-coding.html" style="border-color:rgba(255,255,255,.3);color:#fff">About passenger boat coding</a></div>
+      <div class="ck-by"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114"><span>Technical guidance from McCollam Marine — naval architects &amp; marine surveyors since 2011.</span></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="phone" id="phone">
+        <div class="scr">
+          <small>CodedOk · illustrative screen</small>
+          <h4>My vessel</h4>
+          <div class="ring"><svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="42"/><circle class="p" cx="50" cy="50" r="42"/></svg><b>✓</b></div>
+          <div class="row"><i></i>Example check one</div>
+          <div class="row"><i></i>Example check two</div>
+          <div class="row"><i></i>Example check three</div>
+          <div class="row"><i></i>Example check four</div>
+          <div class="stamp">CODED OK ✓</div>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="note"><strong>Prototype — not on the live site.</strong> Everything highlighted in yellow is a placeholder for you to fill in, and the phone screen is an illustration, not the real app. Swap in real screenshots when you have them.</div>
+  <div class="shead"><div><span class="label eyebrow">How it came together</span><h2 class="h2">Built by a developer, <span class="accent">checked by a surveyor.</span></h2></div>
+  <p class="lead sr"><mark>[Two sentences on why the app was made and how Joe was involved.]</mark></p></div>
+  <div class="steps">
+    <div><h3>The idea</h3><p><mark>[What problem Joseph set out to solve.]</mark></p></div>
+    <div><h3>The expertise</h3><p><mark>[What McCollam Marine contributed — e.g. reviewing the content against real surveying practice.]</mark></p></div>
+    <div><h3>The app</h3><p><mark>[Where it is today and who it is for.]</mark></p></div>
+  </div>
+</div></section>
+<script>(function(){var p=document.getElementById('phone'),s=p&&p.parentNode;if(!p||window.matchMedia('(prefers-reduced-motion: reduce)').matches||window.matchMedia('(hover: none)').matches)return;
+s.addEventListener('mousemove',function(e){var r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;p.style.transform='rotateY('+(x*26)+'deg) rotateX('+(-y*18)+'deg)';});
+s.addEventListener('mouseleave',function(){p.style.transform='';});})();</script>
+<footer class="footer">
+  <div class="f-brand"><div class="wrap">
+    <a class="brand" href="../index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async"></a>
+    <p>Naval Architects &amp; Marine Surveyors<br>Glens of Antrim, Northern Ireland · Est. 2011</p>
+    <a href="../index.html#contact" class="btn btn-primary">Request a Quote <span class="ar">→</span></a>
+  </div></div><div class="wrap">
+    <div class="f-top">
+      <div><span class="f-name">McCollam Marine</span>
+        <p class="f-desc">Naval Architects and Marine Surveyors providing expert coding, survey, stability and architectural services across Northern Ireland, Ireland and the UK.</p></div>
+      <div><h5>Services</h5><ul>
+        <li><a href="../pages/passenger-boat-coding.html">Passenger Boat Coding</a></li>
+        <li><a href="../pages/boat-surveys.html">Boat Surveys</a></li>
+        <li><a href="../pages/stability.html">Stability</a></li>
+        <li><a href="../pages/fishing-vessels.html">Fishing Vessels</a></li>
+        <li><a href="../pages/boat-design.html">Boat Design</a></li></ul></div>
+      <div><h5>Practice</h5><ul>
+        <li><a href="../pages/about.html">About</a></li>
+        <li><a href="../pages/services.html">Services</a></li>
+        <li><a href="../pages/gallery.html">Work</a></li>
+        <li><a href="../pages/terms.html">Terms of Business</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li></ul></div>
+      <div><h5>Contact</h5><ul>
+        <li><a href="mailto:info@mccollammarine.com">info@mccollammarine.com</a></li>
+        <li>Based in Northern Ireland</li>
+        <li>Serving Ireland, UK &amp; Beyond</li></ul></div>
+    </div>
+    <div class="f-bottom"><p>© <span data-year>2026</span> McCollam Marine. All rights reserved.</p><p>MCA · YDSA · YBDSA · Mecal · SEAFISH &nbsp;|&nbsp; Website by <a class="f-credit" href="https://mclaughlindigital.co.uk" target="_blank" rel="noopener">mclaughlindigital.co.uk</a></p></div>
+  </div></footer>
+<a class="wa" href="https://wa.me/447557912520" target="_blank" rel="noopener" aria-label="Message McCollam Marine on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.400L3 29l6.800-1.700A13 13 0 1 0 16 3zm0 2.400A10.600 10.600 0 1 1 10.300 25l-.400-.200-3.600.900.900-3.500-.300-.400A10.600 10.600 0 0 1 16 5.400zm-4.300 5c-.300 0-.700.100-1 .500-.400.400-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.200.300 2.600 4.100 6.400 5.600 3.200 1.200 3.800 1 4.500.900.700-.100 2.200-.900 2.500-1.800.300-.900.300-1.600.200-1.800-.100-.200-.300-.300-.700-.500l-2.500-1.200c-.300-.100-.600-.200-.800.200-.300.400-1 1.200-1.200 1.400-.200.200-.400.300-.800.100-.400-.200-1.600-.600-3-1.900-1.100-1-1.900-2.200-2.100-2.600-.200-.400 0-.600.200-.800l.600-.700c.200-.200.200-.400.400-.600.100-.300 0-.500 0-.700l-1.100-2.700c-.300-.700-.600-.600-.800-.600h-1z"/></svg><span>WhatsApp</span></a>
+<script src="../assets/js/main.js?v=1796250921"></script>
+</body>
+</html>
