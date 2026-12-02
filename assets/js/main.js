@@ -50,10 +50,11 @@
     var suffix = el.getAttribute('data-suffix') || '';
     if (reduce || isNaN(target)) { el.textContent = (isNaN(target)?el.textContent:target) + suffix; return; }
     var start=null, dur=1500;
-    (function step(ts){ if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
+    function step(ts){ if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
       el.textContent = Math.round(target*(1-Math.pow(1-p,3))) + suffix;
       if(p<1) requestAnimationFrame(step);
-    })();
+    }
+    requestAnimationFrame(step);
   }
   var counters = [].slice.call(document.querySelectorAll('[data-count]'));
   if (io && counters.length) {
