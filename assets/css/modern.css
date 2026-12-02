@@ -534,3 +534,27 @@ a.card{display:block;color:inherit}
   .why .n{display:block;grid-row:span 2;font-size:.7rem;padding-top:.25rem}
   .why h3,.why p{grid-column:2}
 }
+
+/* ============================================================ LOGO (SVG + type, replaces 2018 JPG) */
+.brand{gap:.7rem;line-height:1}
+.brand-mark{width:40px;height:40px;flex:none;color:var(--ink-2)}
+.brand-word{display:flex;flex-direction:column;gap:.38rem}
+.brand-word .bw1{font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:1.32rem;letter-spacing:.04em;color:#4d5257;white-space:nowrap}
+.brand-word .bw1 span{color:#17267f}
+.brand-word .bw2{font-family:var(--mono);font-size:.5rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.f-brand .brand-mark{width:56px;height:56px}
+.f-brand .brand-word .bw1{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.f-brand .brand-word .bw2{font-size:.62rem}
+.mnav-logo{display:inline-flex;height:auto}
+@media(max-width:420px){.brand-mark{width:32px;height:32px}.brand-word .bw1{font-size:1.08rem}.brand-word .bw2{font-size:.44rem;letter-spacing:.18em}}
+
+/* nav: keep the Services dropdown link on the same baseline as the others */
+.has-drop{display:flex;align-items:center}
+
+/* photo card labels readable on busy photos */
+.bcard.img .bn{align-self:flex-start;background:rgba(8,13,16,.72);color:#fff;padding:.4rem .6rem;border-radius:3px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.cta-alt{margin-top:1.2rem;font-size:.9rem;color:rgba(246,246,243,.6)}.cta-alt a{color:var(--accent-br);text-decoration:underline;text-underline-offset:3px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.quote{border:1px solid var(--line-2);border-radius:var(--r);padding:1.8rem;background:var(--paper)}
+.quote blockquote{font-family:var(--disp);font-size:1.15rem;line-height:1.5;color:var(--ink)}
+.quote figcaption{margin-top:1.2rem;font-size:.82rem;color:var(--ink-2)}.quote figcaption b{color:var(--ink)}
