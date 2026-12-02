@@ -121,6 +121,51 @@
     });
   }
 
+
+  /* ---- gallery filter ---- */
+  var gf = document.querySelector('.gfilter');
+  if (gf) {
+    gf.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      gf.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      var f = b.getAttribute('data-f');
+      document.querySelectorAll('.gal-full .gcell').forEach(function (c) { c.hidden = !(f === 'all' || c.getAttribute('data-cat') === f); });
+    });
+  }
+
+  /* ---- lightbox ---- */
+  var lbHost = document.querySelector('[data-lightbox]');
+  if (lbHost) {
+    var lb = document.createElement('div');
+    lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Photo viewer'); lb.hidden = true;
+    lb.innerHTML = '<button type="button" class="lb-x" aria-label="Close">×</button><button type="button" class="lb-n lb-prev" aria-label="Previous photo">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="lb-n lb-next" aria-label="Next photo">›</button>';
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('figcaption'), cur = 0, last = null;
+    function cells() { return [].slice.call(lbHost.querySelectorAll('.gcell:not([hidden])')); }
+    function lbShow(i) {
+      var list = cells(); if (!list.length) return;
+      cur = (i + list.length) % list.length;
+      var im = list[cur].querySelector('img');
+      lbImg.src = im.getAttribute('src'); lbImg.alt = im.alt;
+      lbCap.textContent = im.alt + '  ·  ' + (cur + 1) + ' / ' + list.length;
+    }
+    function lbOpen(i) { last = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-x').focus(); }
+    function lbClose() { lb.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); }
+    lbHost.addEventListener('click', function (e) { var c = e.target.closest('.gcell'); if (c) lbOpen(cells().indexOf(c)); });
+    lb.addEventListener('click', function (e) {
+      if (e.target.closest('.lb-prev')) lbShow(cur - 1);
+      else if (e.target.closest('.lb-next')) lbShow(cur + 1);
+      else if (e.target.closest('.lb-x') || e.target === lb) lbClose();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') lbClose(); else if (e.key === 'ArrowLeft') lbShow(cur - 1); else if (e.key === 'ArrowRight') lbShow(cur + 1);
+    });
+    var tx = null;
+    lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) { if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null; if (Math.abs(dx) > 45) lbShow(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
+  }
+
   /* ---- footer year ---- */
   var y = document.querySelector('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();
