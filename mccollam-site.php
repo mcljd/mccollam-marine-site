@@ -3,7 +3,8 @@
  * Plugin Name: McCollam Marine Site
  * Description: Serves the redesigned McCollam Marine pages. Deactivate this plugin to return to the previous design.
  * Version: 1.1.0
- * Author: MCL Tech
+ * Author: McLaughlin Digital
+ * Author URI: https://mclaughlindigital.co.uk
  */
 
 if ( ! defined( 'ABSPATH' ) ) {

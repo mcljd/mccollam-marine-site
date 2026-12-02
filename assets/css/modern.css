@@ -502,3 +502,4 @@ a.card{display:block;color:inherit}
 .wa:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(12,18,22,.5)}
 @media(max-width:700px){.wa{width:54px;height:54px;padding:0;justify-content:center}.wa span{display:none}.wa svg{width:28px;height:28px}}
 @media print{.wa{display:none}}
+.f-credit{color:rgba(246,246,243,.75);text-decoration:underline;text-underline-offset:3px;transition:color .3s}.f-credit:hover{color:#fff}
