@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/modern.css?v=1796246284">
+<link rel="stylesheet" href="assets/css/modern.css?v=1796246812">
 </head>
 <body id="top">
 
@@ -18,8 +18,8 @@
   <div class="header-inner">
     <a class="brand" href="index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine"></a>
     <nav class="nav">
-      <a href="#about">Practice</a>
-      <div class="has-drop"><a href="#services">Services</a>
+      <a href="pages/about.html">About</a>
+      <div class="has-drop"><a href="pages/services.html">Services</a>
         <div class="drop">
           <a href="pages/passenger-boat-coding.html">Passenger Boat Coding</a>
           <a href="pages/boat-surveys.html">Boat Surveys</a>
@@ -38,8 +38,8 @@
 <div class="scrim"></div>
 <nav class="mobile-nav" aria-label="Mobile">
   <img class="mnav-logo" src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine">
-  <a href="#about">Practice</a>
-  <a href="#services">Services</a>
+  <a href="pages/about.html">About</a>
+  <a href="pages/services.html">Services</a>
   <a href="pages/passenger-boat-coding.html" class="sub">Passenger Boat Coding</a>
   <a href="pages/boat-surveys.html" class="sub">Boat Surveys</a>
   <a href="pages/boat-design.html" class="sub">Naval Architecture &amp; Design</a>
@@ -113,6 +113,22 @@
   </div>
 </section>
 
+<!-- ============ VESSELS WE SERVE ============ -->
+<section class="section" id="vessels" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div><span class="label eyebrow">Who we work with</span><h2 class="h2">Vessels <span class="accent">we serve</span></h2></div>
+      <p class="lead sr">Technical expertise and regulatory support across the full spectrum of commercial and leisure vessels.</p>
+    </div>
+    <div class="cards c4 reveal" data-d="1">
+      <div class="card"><h3>Fishing Vessels</h3><p>Specialist services for commercial fishing vessels and inspection requirements.</p></div>
+      <div class="card"><h3>Passenger Vessels</h3><p>Coding, documentation and compliance support for passenger operations.</p></div>
+      <div class="card"><h3>Patrol &amp; Rescue</h3><p>Technical support, surveys and documentation for specialist operational vessels.</p></div>
+      <div class="card"><h3>Leisure Craft</h3><p>Surveys and professional advice for owners, buyers and insurers.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PRINCIPAL ============ -->
 <section class="section" id="about" style="background:var(--white)">
   <div class="wrap split">
@@ -130,7 +146,7 @@
         <div class="row"><div class="k">RNLI</div><div class="v">Lifeboat Coxswain — Red Bay All Weather Lifeboat · RNLI crew member since 1996</div></div>
         <div class="row"><div class="k">Surveys</div><div class="v">Pre-purchase · Insurance · Damage assessments · GRP, wood, aluminium and steel vessels</div></div>
       </div>
-      <div style="margin-top:2rem"><a href="#contact" class="btn btn-primary">Work with us <span class="ar">→</span></a></div>
+      <div class="cta-row" style="margin-top:2rem"><a href="pages/about.html" class="btn btn-primary">About McCollam Marine <span class="ar">→</span></a><a href="#contact" class="btn btn-ghost">Discuss Your Project</a></div>
     </div>
   </div>
 </section>
@@ -166,9 +182,30 @@
   <div class="wrap">
     <div class="shead reveal"><div><span class="label eyebrow">04 — Accreditation</span><h2 class="h2">Authorised surveyor for <span class="accent">five</span> certifying authorities.</h2></div>
       <p class="lead sr">McCollam Marine is an authorised surveyor for five recognised certifying authorities, enabling statutory surveys, inspections and documentation in line with the relevant Codes of Practice.</p></div>
-    <div class="auth-card reveal" data-d="1">
-      <img src="https://mccollammarine.com/wp-content/uploads/2026/01/mccollam-marine-is-an-authorised-surveyor-for-major-certifying-authorities.png" alt="MCA, YDSA, YBDSA, Mecal and SEAFISH">
-      <div class="codes"><span>MCA</span><span>YDSA</span><span>YBDSA</span><span>Mecal</span><span>SEAFISH</span></div>
+    <div class="cards c5 reveal" data-d="1">
+      <div class="card"><h3>MCA</h3><p>Maritime &amp; Coastguard Agency</p></div>
+      <div class="card"><h3>YDSA</h3><p>Yacht Designers &amp; Surveyors Association</p></div>
+      <div class="card"><h3>YBDSA</h3><p>Yacht Brokers, Designers &amp; Surveyors Association</p></div>
+      <div class="card"><h3>Mecal</h3><p>Mecal Classification Society</p></div>
+      <div class="card"><h3>SEAFISH</h3><p>Sea Fish Industry Authority</p></div>
+    </div>
+    <p class="auth-note reveal">Clear scope, compliant documentation, and a practical route through certification — helping owners and operators meet requirements efficiently.</p>
+    <div class="reveal" style="margin-top:1.6rem"><a href="#contact" class="btn btn-primary">Discuss Your Requirements <span class="ar">→</span></a></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section dark" id="why">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div><span class="label eyebrow">Why choose us</span><h2 class="h2">Technical precision. <span class="accent">Regulatory clarity.</span></h2></div>
+      <blockquote class="pq sr">&ldquo;Regulatory-first from day one — deliverables built for owners, yards and surveyors to action quickly.&rdquo;<cite>— McCollam Marine</cite></blockquote>
+    </div>
+    <div class="why reveal" data-d="1">
+      <div><span class="n">01</span><h3>Regulatory-First</h3><p>Deliverables aligned with relevant standards and approval pathways from day one.</p></div>
+      <div><span class="n">02</span><h3>Clear Outputs</h3><p>Documentation written for owners, yards and surveyors to understand and act on quickly.</p></div>
+      <div><span class="n">03</span><h3>Technical Precision</h3><p>Accurate drawings, calculations and stability documentation built for real-world use.</p></div>
+      <div><span class="n">04</span><h3>Efficient Turnaround</h3><p>Structured workflow to keep your project moving and reduce costly delays.</p></div>
     </div>
   </div>
 </section>
@@ -179,6 +216,7 @@
   <div class="wrap reveal">
     <span class="label eyebrow" style="color:var(--accent-br)">Get in touch</span>
     <h2 class="h2" style="margin-top:1rem">Tell us about your vessel.</h2>
+    <p class="lead" style="color:rgba(246,246,243,.75);margin-top:1rem">Describe your vessel, objectives and timeline. We&rsquo;ll advise on the best next steps and provide a clear plan of work.</p>
     <a href="mailto:info@mccollammarine.com" class="em">info@mccollammarine.com</a>
     <div class="cta-row"><a href="mailto:info@mccollammarine.com" class="btn btn-primary">Email Us <span class="ar">→</span></a><a href="pages/contact.html" class="btn btn-ghost">Enquiry Form</a></div>
   </div>
@@ -202,7 +240,8 @@
         <li><a href="pages/fishing-vessels.html">Fishing Vessels</a></li>
         <li><a href="pages/boat-design.html">Boat Design</a></li></ul></div>
       <div><h5>Practice</h5><ul>
-        <li><a href="#about">About</a></li>
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/services.html">Services</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="pages/terms.html">Terms of Business</a></li>
         <li><a href="#contact">Contact</a></li></ul></div>
@@ -211,10 +250,10 @@
         <li>Based in Northern Ireland</li>
         <li>Serving Ireland, UK &amp; Beyond</li></ul></div>
     </div>
-    <div class="f-bottom"><p>© <span data-year>2026</span> McCollam Marine. All rights reserved.</p><p>MCA · YDSA · YBDSA · Mecal · SEAFISH</p></div>
+    <div class="f-bottom"><p>© <span data-year>2026</span> McCollam Marine. All rights reserved.</p><p>MCA · YDSA · YBDSA · Mecal · SEAFISH &nbsp;|&nbsp; Website by MCL Tech</p></div>
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=1796246284"></script>
+<script src="assets/js/main.js?v=1796246812"></script>
 </body>
 </html>
