@@ -146,7 +146,7 @@
       var list = cells(); if (!list.length) return;
       cur = (i + list.length) % list.length;
       var im = list[cur].querySelector('img');
-      lbImg.src = im.getAttribute('src'); lbImg.alt = im.alt;
+      lbImg.src = im.getAttribute('data-full') || im.getAttribute('src'); lbImg.alt = im.alt;
       lbCap.textContent = im.alt + '  ·  ' + (cur + 1) + ' / ' + list.length;
     }
     function lbOpen(i) { last = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-x').focus(); }

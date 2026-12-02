@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>McCollam Marine — Naval Architects &amp; Marine Surveyors | Northern Ireland</title>
 <meta name="description" content="Naval architecture and marine surveying across Northern Ireland, Ireland, the UK and beyond. Passenger boat coding, vessel surveys, stability documentation and boat design — 30+ years of precision. Authorised surveyor for MCA, YDSA, YBDSA, Mecal and SEAFISH.">
@@ -9,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" imagesrcset="assets/images/w/pilot-hibernia-bow-640.webp 640w, assets/images/w/pilot-hibernia-bow-1200.webp 1200w, assets/images/w/pilot-hibernia-bow-1800.webp 1800w" imagesizes="(max-width:900px) 100vw, 50vw">
 <style>/* ============================================================
    McCollam Marine — v5 "Studio"
    Modern engineering-studio · high contrast · structured grid
@@ -45,7 +47,7 @@
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-weight:400;line-height:1.55;
   -webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
 ::selection{background:var(--accent);color:#fff}
@@ -514,6 +516,12 @@ a.card{display:block;color:inherit}
 @media(max-width:700px){.wa{width:54px;height:54px;padding:0;justify-content:center}.wa span{display:none}.wa svg{width:28px;height:28px}}
 @media print{.wa{display:none}}
 .f-credit{color:rgba(246,246,243,.75);text-decoration:underline;text-underline-offset:3px;transition:color .3s}.f-credit:hover{color:#fff}
+
+.related{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.related .label{display:block;margin-bottom:.9rem}
+.related div{display:flex;flex-wrap:wrap;gap:.5rem}
+.related a{font-family:var(--disp);font-weight:600;font-size:.88rem;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:100px;padding:.6rem 1rem;transition:.25s}
+.related a:hover{border-color:var(--accent);color:var(--accent)}
 </style>
 </head>
 <body id="top">
@@ -521,7 +529,7 @@ a.card{display:block;color:inherit}
 <!-- ============ HEADER ============ -->
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine"></a>
+    <a class="brand" href="index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async"></a>
     <nav class="nav">
       <a href="pages/about.html">About</a>
       <div class="has-drop"><a href="pages/services.html">Services</a>
@@ -542,7 +550,7 @@ a.card{display:block;color:inherit}
 </header>
 <div class="scrim"></div>
 <nav class="mobile-nav" aria-label="Mobile">
-  <img class="mnav-logo" src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine">
+  <img class="mnav-logo" src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async">
   <a href="pages/about.html">About</a>
   <a href="pages/services.html">Services</a>
   <a href="pages/passenger-boat-coding.html" class="sub">Passenger Boat Coding</a>
@@ -566,7 +574,7 @@ a.card{display:block;color:inherit}
       <div class="hero-cta reveal" data-d="3"><a href="#services" class="btn btn-primary">Our Services <span class="ar">→</span></a><a href="#contact" class="btn btn-ghost">Request a Quote</a></div>
     </div>
     <div class="hero-visual">
-      <div class="hv-img"><img src="assets/images/pilot-hibernia-bow.jpg" alt="Belfast Harbour pilot boat Hibernia lifted out for annual inspection at Carrickfergus Marina"></div>
+      <div class="hv-img"><img src="assets/images/pilot-hibernia-bow.jpg" alt="Belfast Harbour pilot boat Hibernia lifted out for annual inspection at Carrickfergus Marina" srcset="assets/images/w/pilot-hibernia-bow-640.webp 640w, assets/images/w/pilot-hibernia-bow-1200.webp 1200w, assets/images/w/pilot-hibernia-bow-1800.webp 1800w" sizes="(max-width:900px) 100vw, 50vw" width="2000" height="1500" decoding="async" fetchpriority="high"></div>
       <div class="hv-card reveal" data-d="3"><span class="k">Recent work</span><b>Pilot boat annual inspection</b><span class="s">Belfast Harbour · Carrickfergus Marina</span></div>
     </div>
   </div>
@@ -596,11 +604,11 @@ a.card{display:block;color:inherit}
       <p class="lead sr">From initial concept through to full certification — McCollam Marine provides the technical expertise and regulatory knowledge your vessel project demands.</p>
     </div>
     <div class="bento reveal" data-d="1">
-      <a class="bcard img c6 r2" href="pages/passenger-boat-coding.html"><img src="assets/images/pilot-hibernia-bow.jpg" alt=""><span class="bn">01 — CODING</span><div><h3 class="h3">Passenger Boat Coding</h3><p>Guidance and survey support for passenger vessel coding and compliance with all applicable Codes of Practice.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
+      <a class="bcard img c6 r2" href="pages/passenger-boat-coding.html"><img src="assets/images/pilot-hibernia-bow.jpg" alt="Pilot boat lifted out for inspection" srcset="assets/images/w/pilot-hibernia-bow-640.webp 640w, assets/images/w/pilot-hibernia-bow-1200.webp 1200w, assets/images/w/pilot-hibernia-bow-1800.webp 1800w" sizes="(max-width:700px) 100vw, 50vw" width="2000" height="1500" decoding="async" loading="lazy"><span class="bn">01 — CODING</span><div><h3 class="h3">Passenger Boat Coding</h3><p>Guidance and survey support for passenger vessel coding and compliance with all applicable Codes of Practice.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
       <a class="bcard c6" href="pages/boat-surveys.html"><span class="bn">02 — SURVEY</span><div><h3 class="h3">Boat Surveys</h3><p>Pre-purchase, insurance and condition surveys across all vessel types — accurate, thorough and independently delivered.</p></div><span class="bgo">Open <span class="ar">→</span></span></a>
-      <a class="bcard img c3" href="pages/boat-design.html"><img src="assets/images/yacht-grey.jpg" alt=""><span class="bn">03 — DESIGN</span><div><h3 class="h3">Naval Architecture</h3><p>Design support, structural input and full documentation from concept through to delivery.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
+      <a class="bcard img c3" href="pages/boat-design.html"><img src="assets/images/yacht-grey.jpg" alt="Sailing yacht alongside a marina pontoon" srcset="assets/images/w/yacht-grey-640.webp 640w, assets/images/w/yacht-grey-1200.webp 1200w" sizes="(max-width:700px) 100vw, 50vw" width="1500" height="1125" decoding="async" loading="lazy"><span class="bn">03 — DESIGN</span><div><h3 class="h3">Naval Architecture</h3><p>Design support, structural input and full documentation from concept through to delivery.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
       <a class="bcard c3" href="pages/stability.html"><span class="bn">04 — STABILITY</span><div><h3 class="h3">Stability</h3><p>Stability calculations and documentation aligned with your vessel&rsquo;s operational profile and regulatory requirements.</p></div><span class="bgo">Open <span class="ar">→</span></span></a>
-      <a class="bcard img c6" href="pages/fishing-vessels.html"><img src="assets/images/trawler-sophie-louise.jpg" alt=""><span class="bn">05 — FISHING</span><div><h3 class="h3">Fishing Vessels</h3><p>Specialist services for commercial fishing vessels — surveys, compliance support and inspection requirements.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
+      <a class="bcard img c6" href="pages/fishing-vessels.html"><img src="assets/images/trawler-sophie-louise.jpg" alt="Fishing vessel Sophie Louise in dry dock" srcset="assets/images/w/trawler-sophie-louise-640.webp 640w, assets/images/w/trawler-sophie-louise-1200.webp 1200w, assets/images/w/trawler-sophie-louise-1800.webp 1800w" sizes="(max-width:700px) 100vw, 50vw" width="2000" height="1500" decoding="async" loading="lazy"><span class="bn">05 — FISHING</span><div><h3 class="h3">Fishing Vessels</h3><p>Specialist services for commercial fishing vessels — surveys, compliance support and inspection requirements.</p><span class="bgo">Open <span class="ar">→</span></span></div></a>
       <a class="bcard c6" href="#contact"><span class="bn">06 — TONNAGE</span><div><h3 class="h3">Tonnage Certification</h3><p>Tonnage measurement and certification for vessel registration and compliance across all regulatory frameworks.</p></div><span class="bgo">Enquire <span class="ar">→</span></span></a>
     </div>
   </div>
@@ -748,17 +756,17 @@ a.card{display:block;color:inherit}
   </div>
   <div class="wrap">
     <div class="hscroll reveal" data-d="1">
-      <figure class="hcard"><img src="assets/images/trawler-sophie-louise.jpg" alt="Fishing vessel Sophie Louise"><figcaption>Sophie Louise · Fishing Vessel</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/pilot-hibernia-side.jpg" alt="Belfast Harbour pilot boat Hibernia on the hoist"><figcaption>Belfast Harbour Pilot · Hibernia</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/pilot-hibernia-stern.jpg" alt="Pilot boat Hibernia annual inspection"><figcaption>Pilot · Annual Inspection</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/pilot-rib-hoist.jpg" alt="Pilot RIB on the hoist"><figcaption>Pilot RIB</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/rib-tsunami-pontoon.jpg" alt="RIB Tsunami IV"><figcaption>RIB · Tsunami IV</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/pilot-artemis.jpg" alt="Pilot boat Artemis in the yard"><figcaption>Pilot · Artemis</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/survey-lady-kathleen.jpg" alt="Lady Kathleen"><figcaption>Lady Kathleen</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/workboat-mallaig.jpg" alt="Commercial vessel alongside the quay"><figcaption>Commercial Vessel</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/refit-yacht.jpg" alt="Motor yacht under refit"><figcaption>Vessel Refit</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/heritage-puffers.jpg" alt="Traditional vessels alongside"><figcaption>Traditional Vessels</figcaption></figure>
-      <figure class="hcard"><img src="assets/images/lighthouse-sanda.jpg" alt="Lighthouse seen from the water"><figcaption>At Sea</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/trawler-sophie-louise.jpg" alt="Fishing vessel Sophie Louise" srcset="assets/images/w/trawler-sophie-louise-640.webp 640w, assets/images/w/trawler-sophie-louise-1200.webp 1200w, assets/images/w/trawler-sophie-louise-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Sophie Louise · Fishing Vessel</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/pilot-hibernia-side.jpg" alt="Belfast Harbour pilot boat Hibernia on the hoist" srcset="assets/images/w/pilot-hibernia-side-640.webp 640w, assets/images/w/pilot-hibernia-side-1200.webp 1200w, assets/images/w/pilot-hibernia-side-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Belfast Harbour Pilot · Hibernia</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/pilot-hibernia-stern.jpg" alt="Pilot boat Hibernia annual inspection" srcset="assets/images/w/pilot-hibernia-stern-640.webp 640w, assets/images/w/pilot-hibernia-stern-1200.webp 1200w, assets/images/w/pilot-hibernia-stern-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Pilot · Annual Inspection</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/pilot-rib-hoist.jpg" alt="Pilot RIB on the hoist" srcset="assets/images/w/pilot-rib-hoist-640.webp 640w, assets/images/w/pilot-rib-hoist-1200.webp 1200w, assets/images/w/pilot-rib-hoist-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Pilot RIB</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/rib-tsunami-pontoon.jpg" alt="RIB Tsunami IV" srcset="assets/images/w/rib-tsunami-pontoon-640.webp 640w, assets/images/w/rib-tsunami-pontoon-1200.webp 1200w, assets/images/w/rib-tsunami-pontoon-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>RIB · Tsunami IV</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/pilot-artemis.jpg" alt="Pilot boat Artemis in the yard" srcset="assets/images/w/pilot-artemis-640.webp 640w, assets/images/w/pilot-artemis-1200.webp 1200w, assets/images/w/pilot-artemis-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Pilot · Artemis</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/survey-lady-kathleen.jpg" alt="Lady Kathleen" srcset="assets/images/w/survey-lady-kathleen-640.webp 640w" sizes="(max-width:700px) 84vw, 480px" width="960" height="720" decoding="async" loading="lazy"><figcaption>Lady Kathleen</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/workboat-mallaig.jpg" alt="Commercial vessel alongside the quay" srcset="assets/images/w/workboat-mallaig-640.webp 640w, assets/images/w/workboat-mallaig-1200.webp 1200w, assets/images/w/workboat-mallaig-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Commercial Vessel</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/refit-yacht.jpg" alt="Motor yacht under refit" srcset="assets/images/w/refit-yacht-640.webp 640w, assets/images/w/refit-yacht-1200.webp 1200w, assets/images/w/refit-yacht-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Vessel Refit</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/heritage-puffers.jpg" alt="Traditional vessels alongside" srcset="assets/images/w/heritage-puffers-640.webp 640w, assets/images/w/heritage-puffers-1200.webp 1200w, assets/images/w/heritage-puffers-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>Traditional Vessels</figcaption></figure>
+      <figure class="hcard"><img src="assets/images/lighthouse-sanda.jpg" alt="Lighthouse seen from the water" srcset="assets/images/w/lighthouse-sanda-640.webp 640w, assets/images/w/lighthouse-sanda-1200.webp 1200w, assets/images/w/lighthouse-sanda-1800.webp 1800w" sizes="(max-width:700px) 84vw, 480px" width="2000" height="1500" decoding="async" loading="lazy"><figcaption>At Sea</figcaption></figure>
     </div>
     <div class="hint reveal">⟵ Drag / scroll &nbsp;·&nbsp; <a href="pages/gallery.html" style="color:var(--accent)">View full gallery →</a></div>
   </div>
@@ -799,7 +807,7 @@ a.card{display:block;color:inherit}
 
 <!-- ============ CTA ============ -->
 <section class="section cta" id="contact">
-  <div class="cta-media"><img src="assets/images/sea-wake.jpg" alt=""></div>
+  <div class="cta-media"><img src="assets/images/sea-wake.jpg" alt="" srcset="assets/images/w/sea-wake-640.webp 640w, assets/images/w/sea-wake-1200.webp 1200w, assets/images/w/sea-wake-1800.webp 1800w" sizes="(max-width:700px) 100vw, 50vw" width="2000" height="1500" decoding="async" loading="lazy"></div>
   <div class="wrap reveal">
     <span class="label eyebrow" style="color:var(--accent-br)">Get in touch</span>
     <h2 class="h2" style="margin-top:1rem">Tell us about your vessel.</h2>
@@ -812,7 +820,7 @@ a.card{display:block;color:inherit}
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="f-brand"><div class="wrap">
-    <a class="brand" href="index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine"></a>
+    <a class="brand" href="index.html" aria-label="McCollam Marine — home"><img src="https://mccollammarine.com/wp-content/uploads/2018/01/mccollam-logo-grey-blue-with-sections-and-grid.jpg" alt="McCollam Marine" width="600" height="114" decoding="async"></a>
     <p>Naval Architects &amp; Marine Surveyors<br>Glens of Antrim, Northern Ireland · Est. 2011</p>
     <a href="#contact" class="btn btn-primary">Request a Quote <span class="ar">→</span></a>
   </div></div>
@@ -990,7 +998,7 @@ a.card{display:block;color:inherit}
       var list = cells(); if (!list.length) return;
       cur = (i + list.length) % list.length;
       var im = list[cur].querySelector('img');
-      lbImg.src = im.getAttribute('src'); lbImg.alt = im.alt;
+      lbImg.src = im.getAttribute('data-full') || im.getAttribute('src'); lbImg.alt = im.alt;
       lbCap.textContent = im.alt + '  ·  ' + (cur + 1) + ' / ' + list.length;
     }
     function lbOpen(i) { last = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-x').focus(); }
