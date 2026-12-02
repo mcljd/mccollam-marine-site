@@ -448,6 +448,41 @@ a.card{display:block;color:inherit}
   .card{padding:1.2rem}
   .mobile-nav a{min-height:48px;display:flex;align-items:center}
 }
+
+/* enquiry form rendered by WordPress (Jetpack) inside the redesigned contact page */
+.mm-form form{display:flex;flex-direction:column;gap:1rem;margin:0}
+.mm-form h2{margin:0 0 .2rem}
+.mm-form p{margin:0}
+.mm-form input[type=checkbox],.mm-form input[type=radio]{width:auto;margin-right:.5rem}
+.mm-form label span{text-transform:none;letter-spacing:0;opacity:.7;margin-left:.3rem}
+.mm-form button[type=submit],.mm-form input[type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:50px;width:100%;
+  background:var(--accent);color:#fff;border:0;border-radius:var(--r);font-family:var(--disp);font-weight:600;font-size:.9rem;padding:.9rem 1.4rem;cursor:pointer;transition:background .3s}
+.mm-form button[type=submit]:hover,.mm-form input[type=submit]:hover{background:#0a7f8c}
+.mm-form .wp-block-button,.mm-form .wp-block-jetpack-button{margin:0;width:100%}
+.mm-form .contact-form__input-error,.mm-form .contact-form__error,.mm-form .screen-reader-text,.mm-form .visually-hidden,.mm-form [hidden]{display:none!important}
+.mm-form .contact-form-submission,.mm-form .contact-form__success{color:var(--ink);line-height:1.6}
+
+/* ============================================================ service helper */
+.helper{background:var(--paper);border:1px solid var(--line-2);border-radius:calc(var(--r) + 6px);padding:clamp(1.3rem,3vw,2.4rem);max-width:920px}
+.hbar{display:flex;justify-content:space-between;align-items:center;min-height:32px;margin-bottom:1.1rem}
+.hprog{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.hback{background:none;border:0;cursor:pointer;font-family:var(--disp);font-weight:600;font-size:.85rem;color:var(--ink-2);padding:.4rem 0}
+.hback:hover{color:var(--accent)}
+.hstep h3{margin-bottom:1.1rem;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.hopts{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.hopts button{position:relative;text-align:left;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.05rem 2.6rem 1.05rem 1.15rem;min-height:58px;
+  font-family:var(--disp);font-weight:600;font-size:1rem;color:var(--ink);cursor:pointer;transition:border-color .25s,transform .25s var(--ease),box-shadow .25s}
+.hopts button::after{content:"";position:absolute;right:1.1rem;top:50%;width:8px;height:8px;border-right:2px solid var(--accent);border-top:2px solid var(--accent);transform:translateY(-50%) rotate(45deg)}
+.hopts button:hover,.hopts button:focus-visible{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 14px 30px -20px rgba(14,17,19,.4);outline:none}
+.hres .label{display:block;margin-bottom:.8rem}
+.hres .h2{margin-bottom:.9rem}
+.hres .lead{margin-bottom:1rem}
+.halso{font-size:.95rem;color:var(--ink-2);margin-bottom:1.4rem}.halso a{color:var(--accent);font-weight:600}
+.hres .cta-row{margin-top:1.4rem}
+.hnote{font-size:.8rem;color:var(--ink-3);margin-top:1.3rem}
+.helper [hidden]{display:none!important}
+@media(max-width:700px){.hopts{grid-template-columns:1fr}.helper{padding:1.2rem}}
+#helper .shead h2{max-width:none}
 </style>
 </head>
 <body id="top">
@@ -552,8 +587,90 @@ a.card{display:block;color:inherit}
   </div>
 </section>
 
+<!-- ============ SERVICE HELPER ============ -->
+<section class="section" id="helper" style="background:var(--white)">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div><span class="label eyebrow">Not sure where to start?</span><h2 class="h2">Which service <span class="accent">do I need?</span></h2></div>
+      <p class="lead sr">Answer two quick questions and we will point you to the right service.</p>
+    </div>
+    <div class="helper reveal" data-d="1" data-helper>
+      <div class="hbar"><span class="hprog">Step 1 of 2</span><button type="button" class="hback" hidden>← Back</button></div>
+      <div class="hstep" data-step="1">
+        <h3 class="h3">What kind of vessel is it?</h3>
+        <div class="hopts">
+          <button type="button" data-v="Fishing vessel">Fishing vessel</button>
+          <button type="button" data-v="Passenger or charter boat">Passenger or charter boat</button>
+          <button type="button" data-v="Workboat, pilot or commercial craft">Workboat, pilot or commercial craft</button>
+          <button type="button" data-v="Leisure yacht or motorboat">Leisure yacht or motorboat</button>
+        </div>
+      </div>
+      <div class="hstep" data-step="2" hidden>
+        <h3 class="h3">What do you need to do?</h3>
+        <div class="hopts">
+          <button type="button" data-n="buy">Buy a vessel</button>
+          <button type="button" data-n="ins">Arrange insurance or check its condition</button>
+          <button type="button" data-n="op">Operate commercially or carry passengers</button>
+          <button type="button" data-n="build">Build, modify or convert a vessel</button>
+          <button type="button" data-n="ton">Register it or have tonnage measured</button>
+          <button type="button" data-n="dmg">Assess damage after an incident</button>
+        </div>
+      </div>
+      <div class="hres" data-res="pre" data-service="Pre-Purchase Survey" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Pre-Purchase Survey</h3>
+        <p class="lead">A comprehensive assessment of a vessel&rsquo;s structural condition, machinery, safety equipment and compliance status before you commit to purchase.</p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/boat-surveys.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="ins" data-service="Insurance / Condition Survey" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Insurance or Condition Survey</h3>
+        <p class="lead">Independent condition survey reports prepared to the standard required by marine insurers across the UK and Ireland.</p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/boat-surveys.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="dmg" data-service="Damage Survey" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Damage Survey</h3>
+        <p class="lead">Assessment of damage following incidents, groundings or accidents — supporting insurance claims and repair scoping.</p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/boat-surveys.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="code" data-service="Passenger Boat Coding" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Passenger Boat Coding</h3>
+        <p class="lead">Guidance and survey support for passenger vessel coding and compliance with all applicable Codes of Practice.</p><p class="halso">Often needed alongside: <a href="pages/stability.html">Stability Documentation</a></p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/passenger-boat-coding.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="fish" data-service="Fishing Vessel Services" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Fishing Vessel Services</h3>
+        <p class="lead">Specialist services for commercial fishing vessels — surveys, compliance support and inspection requirements.</p><p class="halso">Often needed alongside: <a href="pages/stability.html">Stability Documentation</a></p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/fishing-vessels.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="design" data-service="Naval Architecture & Boat Design" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Naval Architecture &amp; Boat Design</h3>
+        <p class="lead">Design support, structural input and technical documentation from initial concept through to final delivery.</p><p class="halso">Often needed alongside: <a href="pages/stability.html">Stability Documentation</a></p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/boat-design.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+      <div class="hres" data-res="ton" data-service="Tonnage Certification" hidden>
+        <span class="label">You most likely need</span>
+        <h3 class="h2">Tonnage Certification</h3>
+        <p class="lead">Tonnage measurement and certification for vessel registration and compliance across all regulatory frameworks.</p>
+        <div class="cta-row"><a class="btn btn-primary hmail" href="mailto:info@mccollammarine.com">Email this enquiry <span class="ar">→</span></a><a class="btn btn-ghost" href="pages/services.html">About this service</a></div>
+        <p class="hnote">This is a guide only — we will confirm exactly what your vessel needs when you get in touch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ VESSELS WE SERVE ============ -->
-<section class="section" id="vessels" style="padding-top:0">
+<section class="section" id="vessels">
   <div class="wrap">
     <div class="shead reveal">
       <div><span class="label eyebrow">Who we work with</span><h2 class="h2">Vessels <span class="accent">we serve</span></h2></div>
@@ -777,6 +894,43 @@ a.card{display:block;color:inherit}
     window.addEventListener('scroll', function(){ if(!ticking){ ticking=true; requestAnimationFrame(para);} }, { passive:true });
     window.addEventListener('resize', para, { passive:true });
     para();
+  }
+
+
+  /* ---- "Which service do I need?" helper ---- */
+  var helper = document.querySelector('[data-helper]');
+  if (helper) {
+    var steps = helper.querySelectorAll('.hstep');
+    var results = helper.querySelectorAll('.hres');
+    var prog = helper.querySelector('.hprog');
+    var back = helper.querySelector('.hback');
+    var vessel = '', stage = 1;
+    function show(n, key) {
+      stage = n;
+      steps.forEach(function (s) { s.hidden = (String(n) !== s.getAttribute('data-step')); });
+      results.forEach(function (r) { r.hidden = !(n === 3 && r.getAttribute('data-res') === key); });
+      prog.textContent = n === 3 ? 'Our suggestion' : 'Step ' + n + ' of 2';
+      back.hidden = (n === 1);
+      back.textContent = n === 3 ? '← Start again' : '← Back';
+    }
+    helper.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b === back) { show(stage === 3 ? 1 : stage - 1); return; }
+      if (b.hasAttribute('data-v')) { vessel = b.getAttribute('data-v'); show(2); return; }
+      if (b.hasAttribute('data-n')) {
+        var need = b.getAttribute('data-n'), fishing = vessel === 'Fishing vessel';
+        var key = { buy: 'pre', ins: 'ins', dmg: 'dmg', build: 'design', op: fishing ? 'fish' : 'code', ton: fishing ? 'fish' : 'ton' }[need];
+        show(3, key);
+        var r = helper.querySelector('.hres[data-res="' + key + '"]');
+        var service = r.getAttribute('data-service');
+        var body = 'Vessel type: ' + vessel + '\nI need to: ' + b.textContent.trim() + '\nSuggested service: ' + service +
+          '\n\nVessel name / length:\nLocation:\nTimescale:\n\nDetails:\n';
+        r.querySelector('.hmail').href = 'mailto:info@mccollammarine.com?subject=' +
+          encodeURIComponent('Enquiry: ' + service + ' — ' + vessel) + '&body=' + encodeURIComponent(body);
+        helper.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+      }
+    });
   }
 
   /* ---- footer year ---- */

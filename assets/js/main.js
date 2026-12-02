@@ -84,6 +84,43 @@
     para();
   }
 
+
+  /* ---- "Which service do I need?" helper ---- */
+  var helper = document.querySelector('[data-helper]');
+  if (helper) {
+    var steps = helper.querySelectorAll('.hstep');
+    var results = helper.querySelectorAll('.hres');
+    var prog = helper.querySelector('.hprog');
+    var back = helper.querySelector('.hback');
+    var vessel = '', stage = 1;
+    function show(n, key) {
+      stage = n;
+      steps.forEach(function (s) { s.hidden = (String(n) !== s.getAttribute('data-step')); });
+      results.forEach(function (r) { r.hidden = !(n === 3 && r.getAttribute('data-res') === key); });
+      prog.textContent = n === 3 ? 'Our suggestion' : 'Step ' + n + ' of 2';
+      back.hidden = (n === 1);
+      back.textContent = n === 3 ? '← Start again' : '← Back';
+    }
+    helper.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b === back) { show(stage === 3 ? 1 : stage - 1); return; }
+      if (b.hasAttribute('data-v')) { vessel = b.getAttribute('data-v'); show(2); return; }
+      if (b.hasAttribute('data-n')) {
+        var need = b.getAttribute('data-n'), fishing = vessel === 'Fishing vessel';
+        var key = { buy: 'pre', ins: 'ins', dmg: 'dmg', build: 'design', op: fishing ? 'fish' : 'code', ton: fishing ? 'fish' : 'ton' }[need];
+        show(3, key);
+        var r = helper.querySelector('.hres[data-res="' + key + '"]');
+        var service = r.getAttribute('data-service');
+        var body = 'Vessel type: ' + vessel + '\nI need to: ' + b.textContent.trim() + '\nSuggested service: ' + service +
+          '\n\nVessel name / length:\nLocation:\nTimescale:\n\nDetails:\n';
+        r.querySelector('.hmail').href = 'mailto:info@mccollammarine.com?subject=' +
+          encodeURIComponent('Enquiry: ' + service + ' — ' + vessel) + '&body=' + encodeURIComponent(body);
+        helper.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+      }
+    });
+  }
+
   /* ---- footer year ---- */
   var y = document.querySelector('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();
