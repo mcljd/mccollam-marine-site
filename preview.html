@@ -382,6 +382,72 @@ a.card{display:block;color:inherit}
 .why p{font-size:.88rem;line-height:1.6;color:rgba(246,246,243,.66);margin:0}
 @media(max-width:900px){.why{grid-template-columns:1fr 1fr}}@media(max-width:520px){.why{grid-template-columns:1fr}}
 #authorities .shead h2{max-width:20ch}
+
+/* ============================================================ MOBILE — calm, list-based layout */
+@media(max-width:700px){
+  :root{--r:14px;--gut:20px}
+  body{font-size:17px}
+  .section{padding-block:3.5rem}
+  .proof,.sec-stats{display:none}
+  #vessels{padding-top:0!important}
+  .h2{font-size:1.9rem;line-height:1.08}
+  .lead{font-size:1.02rem}
+  .shead{gap:.9rem;margin-bottom:1.6rem}
+  .shead h2,#authorities .shead h2{max-width:none}
+  .label{font-size:.6rem}
+  /* buttons: full-width, 50px tap targets */
+  .btn{min-height:50px;justify-content:center;border-radius:12px;font-size:.95rem;padding-inline:1.2rem}
+  .hero-cta,.cta-row{flex-direction:column;gap:.6rem}
+  .hero-cta .btn,.cta-row .btn,.f-brand .btn{width:100%}
+  /* hero */
+  .hero-copy{padding:2.2rem var(--gut) 2rem}
+  .hero-title{font-size:2.15rem}
+  .hero-sub{font-size:1rem;margin-bottom:1.6rem}
+  .hero-visual{aspect-ratio:4/3;margin:0 var(--gut) 1.4rem;border-radius:var(--r);overflow:hidden}
+  .hero-visual::before{display:none}
+  .hv-img{clip-path:none}
+  .hv-card{left:.8rem;right:.8rem;bottom:.8rem;max-width:none;border-radius:10px;padding:.8rem 1rem;border-left:0}
+  .hero-plan{display:none}
+  .hero-strip .hs b{font-size:1.35rem}
+  /* grouped lists: services, vessels, authorities */
+  .bento,.cards.c4,.cards.c5{display:block;background:var(--white);border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;margin:0}
+  .bcard,.bcard.img{display:block;min-height:0;border:0;border-radius:0;background:transparent;color:var(--ink);padding:1.05rem 2.6rem 1.05rem 1.1rem;position:relative;border-bottom:1px solid var(--line-2);box-shadow:none!important;transform:none!important}
+  .bcard:last-child,.cards.c4 .card:last-child,.cards.c5 .card:last-child{border-bottom:0}
+  .bcard.img img,.bcard.img::after,.bcard .bn,.bcard .bgo{display:none}
+  .bcard h3,.bcard.img h3{margin:0 0 .25rem;color:var(--ink);font-size:1.08rem}
+  .bcard p,.bcard.img p{color:var(--ink-2);font-size:.9rem;max-width:none;margin:0}
+  .bcard::before{content:"";position:absolute;right:1.1rem;top:50%;width:8px;height:8px;border-right:2px solid var(--ink-3);border-top:2px solid var(--ink-3);transform:translateY(-50%) rotate(45deg);opacity:.6}
+  .cards.c4 .card,.cards.c5 .card{border:0;border-radius:0;border-bottom:1px solid var(--line-2);padding:1rem 1.1rem;box-shadow:none!important;transform:none!important}
+  .cards.c4 .card h3{font-size:1.05rem;margin-bottom:.2rem}
+  .cards.c5 .card{display:flex;align-items:baseline;gap:.9rem}
+  .cards.c5 .card h3{font-size:1.05rem;font-weight:700;letter-spacing:-.01em;margin:0;flex:0 0 5.2rem}
+  .cards.c5 .card p{font-size:.9rem}
+  /* practice */
+  .split .fig img{aspect-ratio:4/3.4}
+  .spec .row{padding:.8rem 0;gap:.2rem}
+  /* why */
+  .why{display:block;border-radius:var(--r)}
+  .why>div{padding:1.1rem 1.2rem;border-bottom:1px solid var(--line-dk2)}
+  .why>div:last-child{border-bottom:0}
+  .why .n{display:none}
+  .why h3{margin:0 0 .3rem;font-size:1.05rem}
+  .pq{font-size:1.02rem}
+  /* work strip */
+  .hcard{flex-basis:84vw;border-radius:var(--r)}
+  .hint{font-size:.56rem}
+  /* footer */
+  .footer .f-brand .wrap{flex-direction:column;align-items:flex-start;gap:1.1rem;padding-block:1.8rem}
+  .f-brand p{min-width:0}
+  .footer .wrap{padding-block:2.6rem 1.8rem}
+  .f-top{gap:1.8rem;padding-bottom:2rem}
+  .f-bottom{flex-direction:column;gap:.6rem}
+  /* inner pages */
+  .page-hero .wrap{padding-block:calc(var(--hh) + 2rem) 2rem}
+  .doc .lead-in{font-size:1.1rem;margin-bottom:1.6rem}
+  .doc h2{font-size:1.4rem;margin-top:2rem}
+  .card{padding:1.2rem}
+  .mobile-nav a{min-height:48px;display:flex;align-items:center}
+}
 </style>
 </head>
 <body id="top">
@@ -475,7 +541,7 @@ a.card{display:block;color:inherit}
 </section>
 
 <!-- ============ STATS ============ -->
-<section class="section" style="padding-top:0">
+<section class="section sec-stats" style="padding-top:0">
   <div class="wrap">
     <div class="stats reveal">
       <div class="stat"><div class="n"><span data-count="30" data-suffix="+">30+</span></div><div class="l">Years Experience</div></div>
