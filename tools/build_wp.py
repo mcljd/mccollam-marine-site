@@ -14,6 +14,7 @@ TITLE = {'index': 'McCollam Marine | Naval Architects & Marine Surveyors Norther
          'fishing-vessels': 'Fishing Vessel Surveys | McCollam Marine – SEAFISH Authorised Surveyor',
          'boat-design': 'Boat Design & Naval Architecture | McCollam Marine – Northern Ireland',
          'gallery': 'Gallery | McCollam Marine – Marine Survey & Naval Architecture Projects',
+         'contact': 'Contact McCollam Marine | Naval Architects & Marine Surveyors NI',
          'terms': 'Terms of Business | McCollam Marine – Naval Architects & Surveyors'}
 OG_IMG = 'https://mccollammarine.com/wp-content/uploads/2026/04/mccollam-marine-og.jpg'
 LD = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService",'
@@ -29,8 +30,6 @@ def link(m):
     return 'href="' + SLUG[name] + frag + '"'
 for f in ['index.html'] + sorted(glob.glob('pages/*.html')):
     name = os.path.basename(f)[:-5]
-    if name == 'contact':
-        continue
     h = open(f).read()
     h = re.sub(r'(src|href)="(?:\.\./)?assets/', r'\1="' + BASE + 'assets/', h)
     h = re.sub(r'href="(?:\.\./|pages/)?([a-z-]+)\.html(#[a-z-]+)?"', link, h)
