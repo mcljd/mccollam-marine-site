@@ -509,3 +509,28 @@ a.card{display:block;color:inherit}
 .related div{display:flex;flex-wrap:wrap;gap:.5rem}
 .related a{font-family:var(--disp);font-weight:600;font-size:.88rem;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:100px;padding:.6rem 1rem;transition:.25s}
 .related a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ============================================================ mobile variety: photo rows, tiles, numbers */
+.bthumb{display:none}
+@media(max-width:700px){
+  .bcard,.bcard.img{display:grid;grid-template-columns:78px 1fr;gap:.95rem;align-items:center;padding:.85rem 2.4rem .85rem .85rem}
+  .bcard.img img,.bcard .bthumb{display:block;position:static;width:78px;height:78px;object-fit:cover;border-radius:12px;transform:none!important}
+  .bcard p,.bcard.img p{font-size:.86rem;line-height:1.45}
+  /* first service is a full photo card */
+  .bcard.r2{grid-template-columns:1fr;gap:0;padding:0 0 1.2rem}
+  .bcard.r2 img{width:100%;height:auto;aspect-ratio:16/9;border-radius:0}
+  .bcard.r2>div{padding:1.1rem 2.6rem 0 1.1rem}
+  .bcard.r2 h3{font-size:1.35rem;margin-bottom:.35rem}
+  .bcard.r2 p{font-size:.95rem}
+  .bcard.r2::before{top:auto;bottom:2.1rem}
+  /* vessel types as a 2 × 2 set of tiles */
+  .cards.c4{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;background:none;border:0;border-radius:0;overflow:visible}
+  .cards.c4 .card{border:1px solid var(--line-2);border-top:3px solid var(--accent);border-radius:var(--r);padding:1rem .95rem}
+  .cards.c4 .card:last-child{border-bottom:1px solid var(--line-2)}
+  .cards.c4 .card h3{font-size:1rem}
+  .cards.c4 .card p{font-size:.82rem;line-height:1.45}
+  /* numbered reasons */
+  .why>div{display:grid;grid-template-columns:2.2rem 1fr;column-gap:.4rem}
+  .why .n{display:block;grid-row:span 2;font-size:.7rem;padding-top:.25rem}
+  .why h3,.why p{grid-column:2}
+}
