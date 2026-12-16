@@ -2,7 +2,7 @@
 /**
  * Plugin Name: McCollam Marine Site
  * Description: Serves the redesigned McCollam Marine pages. Deactivate this plugin to return to the previous design.
- * Version: 1.3.0
+ * Version: 1.3.1
  * Author: McLaughlin Digital
  * Author URI: https://mclaughlindigital.co.uk
  */
@@ -82,7 +82,6 @@ add_action(
 			89    => 'gallery',
 			457   => 'terms',
 			3     => 'contact',
-			12005 => 'codedok',
 		);
 
 		$id = get_queried_object_id();

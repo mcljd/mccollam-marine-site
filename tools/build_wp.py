@@ -53,13 +53,20 @@ def schema(name, url, title, desc):
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False) + '</script>'
 def esc(t):
     return t.replace('&', '&amp;').replace('"', '&quot;')
+# CodedOK stays on the prototype only until Joe has approved it for the live site.
+CODEDOK_LIVE = False
 os.makedirs('wp', exist_ok=True)
 def link(m):
     name, frag = m.group(1), m.group(2) or ''
     return 'href="' + SLUG[name] + frag + '"'
 for f in ['index.html'] + sorted(glob.glob('pages/*.html')):
     name = os.path.basename(f)[:-5]
+    if name == 'codedok' and not CODEDOK_LIVE:
+        continue
     h = open(f).read()
+    if not CODEDOK_LIVE:
+        h = re.sub(r'<!-- ============ CODEDOK ============ -->.*?</section>\s*', '', h, flags=re.S)
+        h = re.sub(r'\s*<li><a href="[^"]*codedok\.html">CodedOK app</a></li>', '', h)
     h = re.sub(r'(?<=["\s,])(?:\.\./)?assets/', BASE + 'assets/', h)
     h = re.sub(r'<meta name="robots"[^>]*>\n?', '', h)
     h = re.sub(r'href="(?:\.\./|pages/)?([a-z-]+)\.html(#[a-z-]+)?"', link, h)
