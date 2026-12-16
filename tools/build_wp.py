@@ -4,7 +4,7 @@ BASE = '/wp-content/plugins/mccollam-site/'
 SLUG = {'index': '/', 'about': '/about-mccollam-marine/', 'services': '/services/',
         'passenger-boat-coding': '/passenger-boat-coding/', 'boat-surveys': '/boat-surveys/',
         'stability': '/stability-book/', 'fishing-vessels': '/fishing-vessels/', 'boat-design': '/boat-design/',
-        'gallery': '/gallery/', 'terms': '/tob/', 'contact': '/contact-us/'}
+        'gallery': '/gallery/', 'terms': '/tob/', 'contact': '/contact-us/', 'codedok': '/codedok/'}
 TITLE = {'index': 'McCollam Marine | Naval Architects & Marine Surveyors Northern Ireland',
          'about': 'About Us | McCollam Marine – Naval Architects & Marine Surveyors',
          'services': 'Marine Services | McCollam Marine – Naval Architects & Surveyors NI',
@@ -15,6 +15,7 @@ TITLE = {'index': 'McCollam Marine | Naval Architects & Marine Surveyors Norther
          'boat-design': 'Boat Design & Naval Architecture | McCollam Marine – Northern Ireland',
          'gallery': 'Gallery | McCollam Marine – Marine Survey & Naval Architecture Projects',
          'contact': 'Contact McCollam Marine | Naval Architects & Marine Surveyors NI',
+         'codedok': 'CodedOK App | Vessel Compliance for Coded Boats – McCollam Marine',
          'terms': 'Terms of Business | McCollam Marine – Naval Architects & Surveyors'}
 OG_IMG = 'https://mccollammarine.com/wp-content/uploads/2026/04/mccollam-marine-og.jpg'
 import json
@@ -34,7 +35,7 @@ WEBSITE = {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "na
            "inLanguage": "en-GB", "publisher": {"@id": SITE + "/#business"}}
 CRUMB = {'about': 'About', 'services': 'Services', 'passenger-boat-coding': 'Passenger Boat Coding', 'boat-surveys': 'Boat Surveys',
          'stability': 'Stability Documentation', 'fishing-vessels': 'Fishing Vessels', 'boat-design': 'Naval Architecture & Boat Design',
-         'gallery': 'Gallery', 'terms': 'Terms of Business', 'contact': 'Contact'}
+         'gallery': 'Gallery', 'terms': 'Terms of Business', 'contact': 'Contact', 'codedok': 'CodedOK'}
 SERVICE = {'passenger-boat-coding', 'boat-surveys', 'stability', 'fishing-vessels', 'boat-design'}
 def schema(name, url, title, desc):
     kind = {'about': 'AboutPage', 'contact': 'ContactPage'}.get(name, 'WebPage')
